@@ -9,6 +9,7 @@ class Order extends Model
 {
     use HasFactory;
 
+    public const STATUSES = ['pending', 'confirmed', 'processed', 'shipped', 'completed', 'cancelled'];
     protected $fillable = [
         'code',
         'user_id',
