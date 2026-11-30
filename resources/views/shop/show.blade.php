@@ -4,7 +4,7 @@
 <div class="card">
     <div class="checkout-layout">
         @if($product->image)
-            <img class="thumb" style="height:340px" src="{{ asset('storage/'.$product->image) }}" alt="{{ $product->name }}">
+            <img class="thumb" style="height:340px" src="{{ asset($product->image) }}" alt="{{ $product->name }}">
         @else
             <div class="thumb" style="height:340px"></div>
         @endif
