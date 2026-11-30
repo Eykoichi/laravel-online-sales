@@ -66,7 +66,7 @@
         <article class="card product-card">
             <a href="{{ route('shop.show',$product->slug) }}">
                 @if($product->image)
-                    <img class="thumb" src="{{ asset($product->image) }}" alt="{{ $product->name }}" loading="lazy">
+                    <img class="thumb" src="{{ asset('storage/'.$product->image) }}" alt="{{ $product->name }}" loading="lazy">
                 @else
                     <div class="thumb product-placeholder" aria-hidden="true">□</div>
                 @endif
