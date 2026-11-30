@@ -37,7 +37,7 @@ Route::get('/checkout', [CheckoutController::class, 'index'])->name('checkout.in
 });
 
 Route::get('/admin', function () {
-    return view('layouts.app');
+    return view('admin.dashboard');
 })->middleware(['auth', 'role:admin'])->name('admin.dashboard');
 
 Route::prefix('admin')->name('admin.')->middleware(['auth', 'role:admin'])->group(function () {
